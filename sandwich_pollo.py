@@ -7,7 +7,7 @@ class SandwichPollo(Sandwich):
 
     def obtenerDescripcion(self):
         base_description = super().obtenerDescripcion()
-        return f"{base_description} - Tipo: {self.tipo_pollo}"
+        return f"{base_description} - Tipo de Pollo: {self.tipo_pollo}"
 
     def obtenerSalsa(self):
         if self.tipo_pollo.lower() == "crispy":

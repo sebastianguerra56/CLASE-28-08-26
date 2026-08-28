@@ -7,8 +7,8 @@ from sandwich_vegetariano import SandwichVegetariano
 def main():
 
     # Crear sandwiches
-    sandwich1 = SandwichPollo("Pollo BBQ", 5000, "Pollo, lechuga, tomate, salsa BBQ", "Crispy",True)
-    sandwich2 = SandwichCarne("Carne Asada", 6000, "Carne, cebolla, pimientos, queso", "Hamburguesa", False)
+    sandwich1 = SandwichPollo("Pollo BBQ", 5000, "Pollo, lechuga, tomate", "Crispy",True)
+    sandwich2 = SandwichCarne("Cuarto De Libra", 6000, "Carne, cebolla, pimientos, queso", "Hamburguesa", False)
     sandwich3 = SandwichVegetariano("Veggie Delight", 7000, "Lechuga, tomate, pepino, hummus", True)
 
 
